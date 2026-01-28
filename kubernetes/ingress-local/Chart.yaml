@@ -1,0 +1,6 @@
+apiVersion: v2
+name: ingress-local
+description: LoadBalancer service for local Ray cluster access
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
